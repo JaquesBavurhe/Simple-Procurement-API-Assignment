@@ -1,0 +1,14 @@
+[
+  {
+    "produceName": "Maize2025",
+    "produceType": "Grain",
+    "date": "2026-01-28",
+    "time": "14:30",
+    "tonnageKg": 1250,
+    "costUGX": 4500000,
+    "dealerName": "KatoSuppliers",
+    "branch": "Maganjo",
+    "contact": "0778123456",
+    "sellingPriceUGX": 4800000
+  }
+]
